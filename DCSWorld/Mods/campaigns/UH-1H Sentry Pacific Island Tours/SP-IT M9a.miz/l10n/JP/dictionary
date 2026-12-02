@@ -1,0 +1,63 @@
+dictionary = 
+{
+	["DictKey_ActionText_103"] = "",
+	["DictKey_ActionText_92"] = "[KILMORE] こっちの林の縁からの迫撃砲射撃を抑えようとしてる。",
+	["DictKey_ActionText_76"] = "[KILMORE] 2-6、心理戦用の音楽をかけろ。音量を上げろ。こちらRomeo Foxtrot。踊ろうか？",
+	["DictKey_ActionText_73"] = "[KILMORE] そうか？ お前たち若いのは軽い板が好きだと思ってたよ。",
+	["DictKey_ActionText_66"] = "[KILMORE] ああ、Wagnerをかける。あのつり目どもは震え上がる。うちの連中は大喜びだ。",
+	["DictKey_ActionText_95"] = "[KILMORE] お前たち、あのにおいが分かるか？",
+	["DictKey_ActionText_70"] = "[KELLY] Californiaです、大佐。",
+	["DictKey_ActionText_65"] = "[WILSON] 音楽……？",
+	["DictKey_descriptionRedTask_2"] = "",
+	["DictKey_ActionText_68"] = "[BABYFACE] 大佐、Chalk 2のKellyもサーファーですよ。",
+	["DictKey_ActionText_105"] = "",
+	["DictKey_ActionText_90"] = "[KILMORE] Hawk 1-2、あの林の縁にナパームを落とせ。くそっ！",
+	["DictKey_ActionText_78"] = "[CHUCK] 小屋から撃たれてる！",
+	["DictKey_ActionText_85"] = "[CHUCK] 下の広場で二次爆発が起きている。",
+	["DictKey_ActionText_72"] = "[KELLY] 重いほうです。",
+	["DictKey_ActionText_75"] = "[BABYFACE] こちらBlack Jack 2-6、目標を視認した。",
+	["DictKey_ActionText_107"] = "",
+	["DictKey_ActionText_74"] = "[KELLY] あれじゃノーズに乗れませんから……",
+	["DictKey_ActionRadioText_98"] = "BLOWIT",
+	["DictKey_ActionText_79"] = "[MURPHY] 逃げろ、Charlie！",
+	["DictKey_ActionText_81"] = "[KILMORE] あの林の縁に20mmを撃ち込め。連射で徹底的に叩け！",
+	["DictKey_ActionText_96"] = "[MURPHY] 何です？",
+	["DictKey_ActionText_111"] = "[KELLY] 潮が満ちるまで待ったほうがいいと思います、大佐。",
+	["DictKey_ActionText_64"] = "[KILMORE] 日の出を背に、東から低空で入る。あと1NMくらいのところで音楽をかける。",
+	["DictKey_ActionText_89"] = "[KILMORE] 中尉、私がこの浜で安全にサーフィンできると言ったら、いいか、この浜は安全なんだ。",
+	["DictKey_sortie_5"] = "SP IT 09- “軍務に感謝を” - 回想",
+	["DictKey_ActionText_80"] = "[CHUCK] こちら3-2、下に大型の兵器を見つけた。降りて確かめる。",
+	["DictKey_descriptionNeutralsTask_4"] = "",
+	["DictKey_ActionText_71"] = "[KILMORE] 重い板と軽い板、どっちが好みだ？",
+	["DictKey_ActionText_88"] = "[BABYFACE] 畜生！ 休暇のために危険を冒しすぎじゃありませんか、大佐？",
+	["DictKey_ActionText_97"] = "[KILMORE] ナパームだ、若いの。あんなにおいは世界にほかにない。朝のナパームのにおいが好きだ。……勝利のにおいだ。",
+	["DictKey_ActionText_67"] = "[HAWK 1-2] Hawk 1-2、指示どおり所定位置についた。",
+	["DictKey_ActionText_94"] = "[KILMORE] よし、全力でやれ。全機を連れてこい。横一列だ。",
+	["DictKey_ActionText_87"] = "[KILMORE] 潮が満ちるまで6時間だ。ここで6時間待つ気か？",
+	["DictKey_descriptionText_1"] = "Mariana諸島でいつもどおりに乗客を運ぶ最後の一日になるはずが、離島での運航を締めくくるのにふさわしい日になった。Napu Breweryで過ごした伝説級の晩の余波と闘いながらも、Skipと私は演習要員をSaipan島からTinian島へ無事に運んだ。そのままGoat島とTurtle島へ飛び、予定されている戦闘捜索救難(CSAR)と艦艇撃沈演習(SINKEX)の準備にあたる搭乗員と支援要員を届けた。一日の任務を済ませ、夕日の中をのんびりSaipan島へ戻ったが、エプロンでArchangelにつかまって最後の頼み事をされた。エンジンを止めるつもりだったが、結局、将官を乗せてIsland Toursの観光コースを一通り回ることになった。Saipan島の見事な海岸線に沿って飛び、Skipが島の自然の美しさや第二次世界大戦の歴史、真偽の怪しい地元の豆知識を織り交ぜた、お得意のガイドを披露した。日没にちょうど間に合うようArchangelをSiesta Hotelで降ろし、Saipan空港に戻ってHopper-43を休ませた。この任務で、北の島々を拠点とした派遣は終了した。翌朝、Skipと私は愛機のHueyと一緒にC-130に乗り込んでGuamに戻った。Sentry Pacific演習の残りと、まったく新しい冒険が待っている。\
+\
+Saipan島での派遣を終え、Skipと私はようやく自分たちの拠点に戻り、またGuamのIsland Tours本部から飛ぶことになった。ずいぶん久しぶりに、今日はSentry Pacific演習を直接支援するフライトではない。私たちがそもそもなぜヘリを飛ばし始めたのか、思い出させてくれる仕事を頼まれた。Northern Mariana諸島でRonin捜査官を支援していたとき、彼は父親に代わって私たちに一つ頼み事をした。その父親はベトナム戦争期のHuey乗りで、1968年のGuam戦役で戦い、今は末期がんと闘っている。最後の願いは単純だ。もう一度だけHueyに乗りたいという。今朝はAganaのFBOまでひとっ飛びして彼を迎え、45分ほど、これ以上ない席から島を見てもらう。\
+\
+今日は軍の任務から次の任務へと急ぐフライトではない。Guam南東部の見事な海岸線を、上空からゆっくり巡るつもりだ。緑豊かな密林の谷や流れ落ちる滝、人里離れた集落、サンゴ礁、険しい崖、手つかずの太平洋の浜辺。Island Tours自慢の観光ルートの一つをたどりながら、かつてまるで違う状況でこの島を知ったお客さんに、忘れられない景色を見てもらう。いつものように、案内はSkipが独特のやり方で担当する。島の歴史や地元の豆知識に、真偽の怪しい話や、ときどきとびきりひどい冗談を織り交ぜた、本人いわくGuam随一のヘリ観光だ。\
+\
+乗客をFBOに送り届けたら、Island Tours本部へ戻って楽園でのまた一日を無事に締めくくる。少なくとも予定ではそうだ。Sentry Pacific演習を通じてSkipと私が学んだことが一つある。ごく単純なフライトでさえ、ずっと記憶に残るものに変わりがちだ。それでも、空は晴れ、Hueyは整備を終えたばかりで、軍の予定を気にする必要もない。今日は、この一便にふさわしい退役軍人に一生の思い出になるフライトを贈り、神と祖国への奉仕に感謝を伝える。それを楽しみにしている。",
+	["DictKey_descriptionBlueTask_3"] = "ミッション制作者からの注意事項\
+ニーボードの最終ページにも掲載されています。\
+\
+このキャンペーンでは副操縦士が無線をチューニングします。ただし、一部のミッショントリガーは正しい周波数に合わせないと作動しません。副操縦士が周波数を合わせ損ねた場合は、自分で設定する必要があることもあります。使用するのはUHF無線機(プリセットあり)、VHF無線機(指定周波数に手動で合わせる)、それに場合によってはFM無線機です。始動手順も副操縦士が主に進めます。彼に合わせて操作してください。スイッチの操作を忘れたら手を貸す必要がありますが、先回りは避けてください。手順の進行がかみ合わなくなった場合は、より積極的に操作してください。始動と停止のチェックリストを一緒に確認し、Skipを補佐してください。実機でも同じです！\
+\
+海岸沿いのツアーで主な見どころに近づいたら、Skipがその場所を案内している間は旋回して待つと、ツアーを十分に楽しめます。100ktで次々と見どころを回ると、ツアーが駆け足になり、Skipが案内に使える時間も短くなります。一か所の案内が終わってから、次の見どころへ向かってください。最後にもう一つ。海岸線に沿って海の真上を飛ぶと、ツアーを最も楽しめます！\
+\
+楽しんでください！",
+	["DictKey_ActionText_84"] = "[JOKER] 橋の上に車両、50口径を搭載。武器に補給するため、向こうへ渡っている。",
+	["DictKey_ActionText_86"] = "[SOLDIER] あそこは本当に危ないですよ、大佐……。McDonaldを失ったのもあの場所です。散々撃たれました。あの岬はCharlieの縄張りです！",
+	["DictKey_ActionText_109"] = "[KILMORE] Charlieはサーフィンなんかしない！",
+	["DictKey_ActionText_77"] = "[JOKER] やっちまえ。連中は隠れる場所にいない。",
+	["DictKey_ActionText_93"] = "[HAWK 1-2] 了解。そっちに向かう。",
+	["DictKey_ActionText_91"] = "[HAWK 1-2] 了解。連中をぶっ潰してやる。",
+	["DictKey_ActionText_83"] = "[CHUCK] 今、村の上空だ。下の道路に車両が見える。",
+	["DictKey_ActionRadioText_99"] = "",
+	["DictKey_ActionText_101"] = "",
+	["DictKey_ActionText_82"] = "[KILMORE] あの右に崩れる波を見ろ。よく見ろ。ほら！ いい6ftのうねりだ！",
+	["DictKey_ActionText_69"] = "[KILMORE] そうなのか、若いの。どこの出身だ？",
+} -- end of dictionary
