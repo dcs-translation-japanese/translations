@@ -1,0 +1,235 @@
+campaign = 
+{
+	["name_JP"] = "Sentry Pacific - Island Tours",
+	["description_JP"] = "Skipと私は、Guamで観光客を乗せて飛ぶことになるとは思ってもいなかった。だが、空軍で長年UH-1 Hueyに乗ってきた二人に、島は別の道を用意していた。Skipは15年ほど前に退役し、のんびり過ごすつもりだったが、数か月で退屈してIsland Toursに入った。そこで彼はパイロットを務めながら、客を楽しませ、地元の顔となり、ありふれたフライトを思い出に変える語り手にもなった。その数年後、私も退役して島に来た。手順をきっちり守る私の飛び方は、初めのうちはGuamのゆったりしたペースに合わなかった。そんな私の面倒を見てくれたのがSkipだ。彼は私の師匠であり、私に悪い影響を与える人でもあり、島の非公式な歴史家でもある。Skipが責任はできるだけ負いたくないと言い出したので、私が主任パイロットを引き受けた。意外な組み合わせだが、これがうまくいっている。私が正確な操縦を担当し、Skipが乗客の相手や無線、それに少し融通を利かせたほうがいいことを引き受ける。二人合わせて何十年ものHueyの経験と、数え切れないほどの話の種がある。安全を守るだけのプロ意識を持ちつつ、どのフライトもちょっとだけ特別なものにしている。さて、Island Toursは今後2週間、Mariana諸島全域でSentry Pacific演習を支援する割のいい軍との契約を獲得した。旅客の空輸に加え、限定的な兵站・貨物輸送支援も行う。",
+	["picture_EN"] = "Campaign_Huey.png",
+	["directory"] = "D:\\Saved Games\\DCS\\Missions\\Campaigns\\en\\",
+	["description"] = "Skip and I never planned to end up flying tourists around Guam, but after long Air Force careers flying UH-1 Hueys, the island had other ideas. Skip retired about fifteen years ago, intending to take it easy, only to get bored within months and join Island Tours, where he became equal parts pilot, entertainer, local fixture, and storyteller with a talent for turning routine flights into memorable experiences. I arrived a few years later after my own retirement, bringing a more structured, by-the-book flying style that initially clashed with Guam’s relaxed pace until Skip took me under his wing as mentor, bad influence, and unofficial island historian. When Skip decided he wanted the least amount of responsibility possible, I stepped into the role of Chief Pilot, and together we settled into an unlikely but effective partnership: I handle the flying with precision, while Skip handles the passengers, radio chatter, and anything that benefits from a little creative interpretation. Between us, we bring decades of Huey experience, countless stories, and enough professionalism to keep things safe while making every flight feel a little less ordinary. Now, for the next two weeks, Island Tours has secured a lucrative military contract supporting the Sentry Pacific exercise throughout the Mariana Islands, providing passenger airlift along with limited logistical and cargo support.",
+	["picture"] = "Campaign_Huey.png",
+	["pictureSuccess_EN"] = "Success_Huey.png",
+	["description_EN"] = "Skip and I never planned to end up flying tourists around Guam, but after long Air Force careers flying UH-1 Hueys, the island had other ideas. Skip retired about fifteen years ago, intending to take it easy, only to get bored within months and join Island Tours, where he became equal parts pilot, entertainer, local fixture, and storyteller with a talent for turning routine flights into memorable experiences. I arrived a few years later after my own retirement, bringing a more structured, by-the-book flying style that initially clashed with Guam’s relaxed pace until Skip took me under his wing as mentor, bad influence, and unofficial island historian. When Skip decided he wanted the least amount of responsibility possible, I stepped into the role of Chief Pilot, and together we settled into an unlikely but effective partnership: I handle the flying with precision, while Skip handles the passengers, radio chatter, and anything that benefits from a little creative interpretation. Between us, we bring decades of Huey experience, countless stories, and enough professionalism to keep things safe while making every flight feel a little less ordinary. Now, for the next two weeks, Island Tours has secured a lucrative military contract supporting the Sentry Pacific exercise throughout the Mariana Islands, providing passenger airlift along with limited logistical and cargo support.",
+	["startStage"] = 1,
+	["necessaryUnits"] = 
+	{
+		["UH-1H"] = "UH-1H",
+	}, -- end of ["necessaryUnits"]
+	["pictureFailed"] = "Failure huey.png",
+	["name_EN"] = "Sentry Pacific - Island Tours",
+	["version"] = 1,
+	["pictureSuccess"] = "Success_Huey.png",
+	["stages"] = 
+	{
+		[1] = 
+		{
+			["name"] = "Stage 1",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M1.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M1.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [1]
+		[2] = 
+		{
+			["name"] = "Stage 2",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M2.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M2.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [2]
+		[3] = 
+		{
+			["name"] = "Stage 3",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M3.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M3.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [3]
+		[4] = 
+		{
+			["name"] = "Stage 4",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M4.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M4.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [4]
+		[5] = 
+		{
+			["name"] = "Stage 5",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M5.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M5.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [5]
+		[6] = 
+		{
+			["name"] = "Stage 6",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M6.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M6.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [6]
+		[7] = 
+		{
+			["name"] = "Stage 7",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M7.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M7.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [7]
+		[8] = 
+		{
+			["name"] = "Stage 8",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M8.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M8.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [8]
+		[9] = 
+		{
+			["name"] = "Stage 9",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M9a.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M9a.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [9]
+		[10] = 
+		{
+			["name"] = "Stage 10",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M10.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M10.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [10]
+		[11] = 
+		{
+			["name"] = "Stage 11",
+			["missions"] = 
+			{
+				[1] = 
+				{
+					["description"] = "",
+					["interval"] = 
+					{
+						[1] = 0,
+						[2] = 100,
+					}, -- end of ["interval"]
+					["file"] = "SP-IT M1.miz",
+					["skipScore"] = 100,
+					["fullpath"] = "D:\\Saved Games\\DCS\\Missions\\_Sentry Pacific Island Tours\\SP-IT M1.miz",
+				}, -- end of [1]
+			}, -- end of ["missions"]
+		}, -- end of [11]
+	}, -- end of ["stages"]
+	["pictureFailed_EN"] = "Failure huey.png",
+	["fullPath"] = "D:\\Saved Games\\DCS\\Missions\\Campaigns\\en\\Sentry Pacific - Island Tours.cmp",
+	["name"] = "Sentry Pacific - Island Tours",
+} -- end of campaign
